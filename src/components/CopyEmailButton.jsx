@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 function CopyEmailButton() {
     const [copied, setCopied] = useState(false);
-    const email = "emial"
+    const email = "email"
     const copyToClipboard = () => {
         navigator.clipboard.writeText(email)
         setCopied(true);
